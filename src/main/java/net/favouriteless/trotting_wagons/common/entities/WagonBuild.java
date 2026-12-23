@@ -259,6 +259,12 @@ public final class WagonBuild {
         return needs[index].name;
     }
 
+    public Need needAt(int index) {
+        if(index < 0 || index >= needs.length)
+            return null;
+        return needs[index];
+    }
+
     public int countAt(int index) {
         return count(needs[index].test);
     }
