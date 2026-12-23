@@ -1,0 +1,17 @@
+Third-party notices for Trotting Wagons Extended
+
+BoneHitboxLib 0.3.0
+Copyright kltyton
+License: LGPL-3.0-only
+Source: https://github.com/kltyton/BoneHitboxLib
+License text: https://www.gnu.org/licenses/lgpl-3.0.html
+GNU GPL v3: https://www.gnu.org/licenses/gpl-3.0.html
+
+This mod jar embeds the unmodified BoneHitboxLib 0.3.0 NeoForge library
+(com.kltyton:bonehitboxlib-neoforge-1.21.1:0.3.0) through NeoForge Jar-in-Jar.
+BoneHitboxLib remains licensed under the GNU Lesser General Public License
+version 3.0 only. Trotting Wagons Extended is a Combined Work that uses
+BoneHitboxLib; the library and its use are covered by LGPL-3.0-only.
+You may replace the embedded library with a compatible newer BoneHitboxLib
+build. Corresponding source for BoneHitboxLib is available at the GitHub
+repository above.

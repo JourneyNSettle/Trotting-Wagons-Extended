@@ -86,6 +86,12 @@ dependencies {
     implementation "software.bernie.geckolib:geckolib-neoforge-${minecraft_version}:${geckolib_version}"
     compileOnly 'com.kltyton:bonehitboxlib-common-1.21.1:0.3.0'
     runtimeOnly 'com.kltyton:bonehitboxlib-neoforge-1.21.1:0.3.0'
+    jarJar(runtimeOnly('com.kltyton:bonehitboxlib-neoforge-1.21.1')) {
+        version {
+            strictly '[0.3.0,)'
+            prefer '0.3.0'
+        }
+    }
     compileOnly 'mezz.jei:jei-1.21.1-neoforge-api:19.21.0.247'
 }
 

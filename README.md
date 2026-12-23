@@ -6,7 +6,7 @@ The test jar is on the [2.0 release](https://github.com/JourneyNSettle/Trotting-
 
 ## Install
 
-Minecraft 1.21.1, NeoForge 21.1.248 or newer, GeckoLib 4.8.3, and BoneHitboxLib 0.3.0. Put the same jars on the server and on every client.
+Minecraft 1.21.1, NeoForge 21.1.248 or newer, and GeckoLib 4.8.3. BoneHitboxLib 0.3.0 is bundled inside the mod jar. Put the same jars on the server and on every client.
 
 [Block Runner](https://www.curseforge.com/minecraft/mc-mods/block-runner) is optional: mod accepts those speed modifiers.
 
@@ -86,3 +86,5 @@ JDK 21. From the repository root run `./gradlew build`, or `gradlew.bat build` o
 ## License
 
 All rights reserved. Authors are listed in `gradle.properties`.
+
+This jar embeds BoneHitboxLib 0.3.0 by kltyton under LGPL-3.0-only. Source: https://github.com/kltyton/BoneHitboxLib. See `META-INF/THIRD-PARTY-NOTICES.txt` in the jar.
