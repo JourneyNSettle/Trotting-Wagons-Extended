@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "trotting_wagons:conestoga_wagon",
+    "trotting_wagons:royal_wagon",
+    "trotting_wagons:armored_wagon",
+    "trotting_wagons:debug_wagon",
+    "trotting_wagons:animal_wagon",
+    "trotting_wagons:log_wagon",
+    "trotting_wagons:barrel_wagon",
+    "trotting_wagons:passenger_wagon",
+    "trotting_wagons:ware_wagon",
+    "trotting_wagons:kibitka_wagon",
+    "trotting_wagons:big_cart"
+  ]
+}
